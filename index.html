@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ekstrakurikuler Badminton</title>
+
+<meta name="description" content="Website resmi ekstrakurikuler badminton Smangat">
+<meta name="keywords" content="badminton, ekskul badminton, Smangat">
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+<h1>INITIALIZING SYSTEM...</h1>
+</div>
+
+<!-- PARTICLES -->
+<canvas id="particles"></canvas>
+
+<header>
+<nav class="navbar">
+<h2 class="logo">BADMINTON</h2>
+
+<ul class="nav-links">
+<li><a href="#home">Home</a></li>
+<li><a href="#profil">Profil</a></li>
+<li><a href="#struktur">Struktur</a></li>
+<li><a href="#galeri">Galeri</a></li>
+<li><a href="#prestasi">Prestasi</a></li>
+<li><a href="#jadwal">Jadwal</a></li>
+<li><a href="#pengumuman">Pengumuman</a></li>
+<li><a href="#dashboard">Dashboard</a></li>
+<li><a href="#survey">Survey</a></li>
+</ul>
+
+<div class="hamburger">
+<i class="fa-solid fa-bars"></i>
+</div>
+</nav>
+</header>
+
+<main>
+
+<!-- HOME -->
+<section id="home" class="section home">
+<div class="container">
+<div class="home-content">
+<h1>Badminton Smangat</h1>
+<p>Wadah pengembangan bakat dan prestasi bulu tangkis siswa.</p>
+
+<a href="https://www.instagram.com/badminton_smangat"
+class="ig-link" target="_blank">
+<i class="fab fa-instagram"></i> @badminton_smangat
+</a>
+
+</div>
+</div>
+</section>
+
+<!-- PROFIL -->
+<section id="profil" class="section profil">
+<div class="container profil-container">
+
+<div class="profil-text">
+<h2>Profil Ekskul</h2>
+<p>
+Ekskul badminton merupakan wadah pengembangan kemampuan teknik,
+strategi permainan, serta pembentukan karakter disiplin dan sportivitas.
+</p>
+</div>
+
+<div class="profil-img">
+<img src="img/logo.jpeg" alt="Logo Ekskul Badminton">
+</div>
+
+</div>
+</section>
+
+<!-- STRUKTUR -->
+<section id="struktur" class="section struktur">
+<div class="container">
+<h2>Struktur Organisasi</h2>
+
+<div class="bagan">
+
+<div class="row">
+<div class="card">
+<h3>Pelatih</h3>
+<p>Wahyu Nur Wachid</p>
+</div>
+
+<div class="card">
+<h3>Pelatih</h3>
+<p>M. Revan Anggara</p>
+</div>
+</div>
+
+<div class="row">
+<div class="card">
+<h3>Ketua</h3>
+<p>Fajar Sakti Ardhiansyah</p>
+</div>
+
+<div class="card">
+<h3>Wakil Ketua</h3>
+<p>Dafi Fahrudin</p>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- GALERI -->
+<section id="galeri" class="section galeri">
+<div class="container">
+<h2>Galeri Kegiatan</h2>
+
+<div class="galeri-grid">
+<img src="img/g1.jpg" class="galeri-img" alt="Latihan badminton">
+<img src="img/g2.jpg" class="galeri-img" alt="Latihan badminton">
+<img src="img/g3.jpg" class="galeri-img" alt="Latihan badminton">
+</div>
+
+</div>
+</section>
+
+<!-- PRESTASI -->
+<section id="prestasi" class="section prestasi">
+<div class="container">
+
+<h2>Prestasi</h2>
+
+<div class="prestasi-grid" id="prestasiContainer">
+<!-- Prestasi otomatis muncul dari JS -->
+</div>
+
+<!-- FORM UPLOAD PRESTASI -->
+<div class="card">
+<h3>Upload Prestasi</h3>
+
+<input type="text" id="judulPrestasi" placeholder="Judul Prestasi">
+<input type="file" id="gambarPrestasi">
+<button onclick="tambahPrestasi()">Upload</button>
+
+</div>
+
+</div>
+</section>
+
+<!-- JADWAL -->
+<section id="jadwal" class="section jadwal">
+<div class="container">
+
+<h2>Jadwal Latihan</h2>
+
+<table>
+<thead>
+<tr>
+<th>Hari</th>
+<th>Waktu</th>
+<th>Tempat</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td>Kamis</td>
+<td>16.00</td>
+<td>Gedung Serbaguna Ngantang</td>
+</tr>
+
+<tr>
+<td>Sabtu</td>
+<td>08.00</td>
+<td>Gedung Serbaguna Ngantang</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+</section>
+
+<!-- PENGUMUMAN DINAMIS -->
+<section id="pengumuman" class="section pengumuman">
+<div class="container">
+
+<h2>Pengumuman</h2>
+
+<div id="pengumumanContainer"></div>
+
+<div class="card">
+<h3>Buat Pengumuman</h3>
+
+<input type="text" id="judulPengumuman" placeholder="Judul">
+<textarea id="isiPengumuman" placeholder="Isi pengumuman"></textarea>
+<button onclick="tambahPengumuman()">Upload</button>
+
+</div>
+
+</div>
+</section>
+
+<!-- DASHBOARD PENGURUS -->
+<section id="dashboard" class="section dashboard">
+<div class="container">
+
+<h2>Dashboard Pengurus</h2>
+
+<div class="dashboard-grid">
+
+<div class="card">
+<h3>Total Prestasi</h3>
+<p id="totalPrestasi">0</p>
+</div>
+
+<div class="card">
+<h3>Total Pengumuman</h3>
+<p id="totalPengumuman">0</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- SURVEY -->
+<section id="survey" class="section survey">
+<div class="container">
+
+<h2>Survey Kepuasan</h2>
+
+<p>Bantu kami meningkatkan kualitas ekskul dengan mengisi survey.</p>
+
+<a href="https://surveyheart.com/form/69925bd88954acdeb7cd3a86"
+class="btn-survey" target="_blank">
+Isi Survey
+</a>
+
+</div>
+</section>
+
+</main>
+
+<footer class="footer">
+<p>© 2026 Badminton Smangat</p>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox">
+<img class="lightbox-img">
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
